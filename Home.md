@@ -49,3 +49,8 @@ case 15:
 
 ## pictures of the game 
 
+![‏‏צילום מסך (189)](https://user-images.githubusercontent.com/93864850/148702031-71113851-f765-4f85-b042-37c5ed14c1bc.png)
+![‏‏צילום מסך (190)](https://user-images.githubusercontent.com/93864850/148702038-b16aec8f-f03c-4825-be65-445e4b9f6da7.png)
+![‏‏צילום מסך (191)](https://user-images.githubusercontent.com/93864850/148702043-84492e6a-eda6-4888-b331-ad0c8269dc6d.png)
+![‏‏צילום מסך (192)](https://user-images.githubusercontent.com/93864850/148702048-4f89ccbe-100e-4c06-ac0f-a2b5b7ea0180.png)
+
